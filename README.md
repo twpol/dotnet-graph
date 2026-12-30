@@ -1,6 +1,11 @@
-# DotNetGraph
+# DotNet Graph
 
 Command-line tool for creating Graphviz/Mermaid graphs of .NET code.
+
+## Policies
+
+- No AI/LLM use of any kind.
+- No bigotry of any kind.
 
 ## Usage
 
